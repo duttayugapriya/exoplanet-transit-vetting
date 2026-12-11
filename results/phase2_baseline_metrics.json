@@ -1,0 +1,50 @@
+{
+  "LogisticRegression_Balanced": {
+    "5Fold_CV": {
+      "PR_AUC": 0.1479352020276281,
+      "ROC_AUC": 0.8020283649986621,
+      "Precision": 0.1044776119402985,
+      "Recall": 0.3783783783783784,
+      "F1": 0.16374269005847952
+    },
+    "Holdout_Test": {
+      "PR_AUC": 0.24959026873780055,
+      "ROC_AUC": 0.8976991150442478,
+      "Precision": 0.15,
+      "Recall": 0.6,
+      "F1": 0.24
+    }
+  },
+  "RandomForest_Balanced": {
+    "5Fold_CV": {
+      "PR_AUC": 0.07127929078613075,
+      "ROC_AUC": 0.8055177950227455,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    },
+    "Holdout_Test": {
+      "PR_AUC": 0.1479850848385331,
+      "ROC_AUC": 0.9192920353982301,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    }
+  },
+  "DualDomainCNN1D": {
+    "5Fold_CV": {
+      "PR_AUC": 0.26862754265023214,
+      "ROC_AUC": 0.8913299438051914,
+      "Precision": 0.32558139534883723,
+      "Recall": 0.3783783783783784,
+      "F1": 0.35
+    },
+    "Holdout_Test": {
+      "PR_AUC": 0.5628571537420863,
+      "ROC_AUC": 0.9964601769911504,
+      "Precision": 0.5,
+      "Recall": 0.4,
+      "F1": 0.4444444444444444
+    }
+  }
+}

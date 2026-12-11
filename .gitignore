@@ -1,0 +1,12 @@
+**`.gitignore`**
+```text
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+data/
+*.fits
+*.csv
+*.pt
+*.npz
+.DS_Store
